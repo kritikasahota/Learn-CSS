@@ -1,0 +1,141 @@
+/* ==========================================
+   CSS UNITS
+   ==========================================
+
+   Definition:
+   CSS units define the size of elements,
+   fonts, margins, padding, width, height,
+   and spacing.
+
+   Types:
+   1. Absolute Units
+   2. Relative Units
+
+========================================== */
+
+body{
+    font-family: Arial, sans-serif;
+    margin: 30px;
+}
+
+h1{
+    text-align: center;
+    color: royalblue;
+}
+
+h2{
+    color: crimson;
+}
+
+/* ==========================================
+   1. ABSOLUTE UNIT (px)
+   ==========================================
+
+   Definition:
+   px (Pixel) is a fixed-size unit.
+
+   It does NOT depend on the parent element
+   or screen size.
+
+========================================== */
+
+.one{
+    font-size:24px;
+}
+
+.two{
+    font-size:18px;
+}
+
+.three{
+    font-size:12px;
+}
+
+/* ==========================================
+   2. PERCENTAGE (%)
+   ==========================================
+
+   Definition:
+   % is relative to the size of the parent.
+
+========================================== */
+
+.parent{
+    width:400px;
+    height:120px;
+    background-color:lightblue;
+    padding:20px;
+}
+
+.percent{
+    width:50%;
+    height:50px;
+    background-color:orange;
+}
+
+/* ==========================================
+   3. EM
+   ==========================================
+
+   Definition:
+   em is relative to the font-size of
+   the parent element.
+
+   Formula:
+   Child Size = Parent Font Size × em value
+
+========================================== */
+
+.em-parent{
+    font-size:20px;
+    background-color:lightgreen;
+    padding:20px;
+}
+
+.em-child{
+    font-size:2em;      /* 20px × 2 = 40px */
+    background-color:yellow;
+}
+
+/* ==========================================
+   4. REM
+   ==========================================
+
+   Definition:
+   rem is relative to the root (<html>)
+   font-size.
+
+   Default root font-size = 16px
+
+   Example:
+   2rem = 32px
+
+========================================== */
+
+.rem{
+    font-size:2rem;
+    background-color:pink;
+    padding:20px;
+}
+
+/* ==========================================
+   5. VIEWPORT UNITS
+   ==========================================
+
+   vh = Viewport Height
+   vw = Viewport Width
+
+   100vh = Full browser height
+   100vw = Full browser width
+
+========================================== */
+
+.viewport{
+    width:50vw;
+    height:20vh;
+
+    background-color:plum;
+    text-align:center;
+    line-height:20vh;
+    font-weight:bold;
+}
