@@ -1,0 +1,320 @@
+/*=========================================================
+                    FLEXBOX NOTES
+===========================================================
+
+Definition:
+Flexbox (Flexible Box Layout) is a one-dimensional layout
+system used to arrange elements in rows or columns.
+
+There are two axes in Flexbox:
+
+1. Main Axis  -> Controlled by flex-direction
+2. Cross Axis -> Perpendicular to Main Axis
+
+Container Properties
+--------------------
+display
+flex-direction
+justify-content
+flex-wrap
+align-items
+align-content
+
+Item Properties
+---------------
+align-self
+flex-grow
+flex-shrink
+flex-basis
+flex (shorthand)
+
+=========================================================*/
+
+
+/*------------------- Page --------------------*/
+
+body{
+    font-family: Arial, sans-serif;
+    background-color:#f5f5f5;
+}
+
+h1{
+    text-align:center;
+}
+
+
+/*=========================================================
+                    FLEX CONTAINER
+=========================================================*/
+
+#container{
+
+    width:85%;
+    height:650px;
+
+    margin:20px auto;
+
+    border:3px solid black;
+    background-color:aliceblue;
+
+
+    /* Makes this element a Flex Container */
+    display:flex;
+
+
+    /*----------------------------------------------------
+    flex-direction
+
+    Definition:
+    Decides the direction of the Main Axis.
+
+    Values:
+    row (default)
+    row-reverse
+    column
+    column-reverse
+    -----------------------------------------------------*/
+
+    flex-direction:row;
+
+
+    /*----------------------------------------------------
+    justify-content
+
+    Definition:
+    Aligns items along the Main Axis.
+
+    Try changing values:
+
+    flex-start
+    center
+    flex-end
+    space-between
+    space-around
+    space-evenly
+    -----------------------------------------------------*/
+
+    justify-content:space-evenly;
+
+
+    /*----------------------------------------------------
+    flex-wrap
+
+    Definition:
+    Allows items to move onto the next line if
+    there isn't enough space.
+
+    nowrap (default)
+    wrap
+    wrap-reverse
+    -----------------------------------------------------*/
+
+    flex-wrap:wrap;
+
+
+    /*----------------------------------------------------
+    align-items
+
+    Definition:
+    Aligns all items along the Cross Axis.
+
+    Values:
+    stretch
+    center
+    flex-start
+    flex-end
+    baseline
+    -----------------------------------------------------*/
+
+    align-items:center;
+
+
+    /*----------------------------------------------------
+    align-content
+
+    Definition:
+    Aligns multiple rows of flex items.
+
+    Works ONLY when:
+    ✔ flex-wrap: wrap
+    ✔ More than one row exists
+
+    Try:
+    center
+    flex-start
+    flex-end
+    space-between
+    space-around
+    space-evenly
+    stretch
+    -----------------------------------------------------*/
+
+    align-content:space-evenly;
+
+}
+
+
+
+/*=========================================================
+                    FLEX ITEMS
+=========================================================*/
+
+.item{
+
+    width:180px;
+    height:100px;
+
+    color:white;
+    font-size:2rem;
+    font-weight:bold;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    border:2px solid white;
+
+    background-color:steelblue;
+
+
+    /*----------------------------------------------------
+    flex-basis
+
+    Definition:
+    Sets the initial size of a flex item.
+
+    It behaves like width but is specially made
+    for Flexbox.
+
+    Change this value and see the difference.
+    -----------------------------------------------------*/
+
+    flex-basis:180px;
+
+
+    /*----------------------------------------------------
+    flex-grow
+
+    Definition:
+    Decides how much an item grows when
+    extra space is available.
+
+    Default = 0
+    -----------------------------------------------------*/
+
+    flex-grow:1;
+
+
+    /*----------------------------------------------------
+    flex-shrink
+
+    Definition:
+    Decides how much an item shrinks
+    when there isn't enough space.
+
+    Default = 1
+
+    0 = Never shrink
+    -----------------------------------------------------*/
+
+    flex-shrink:1;
+
+}
+
+
+
+/*=========================================================
+                align-self
+===========================================================
+
+Definition:
+Overrides align-items for ONE individual item.
+
+Only this box follows align-self.
+Others still follow align-items.
+
+=========================================================*/
+
+.special{
+
+    height:170px;
+
+    background-color:crimson;
+
+    align-self:flex-start;
+
+}
+
+
+
+/*=========================================================
+                flex-grow Example
+===========================================================
+
+This item grows twice as much as
+normal items.
+
+If others have grow = 1
+this one has grow = 2
+
+=========================================================*/
+
+.grow{
+
+    background-color:seagreen;
+
+    flex-grow:2;
+
+}
+
+
+
+/*=========================================================
+            flex-basis + flex-shrink Example
+===========================================================
+
+Initial width = 250px
+
+Won't shrink because
+flex-shrink = 0
+
+=========================================================*/
+
+.shorthand{
+
+    background-color:darkorange;
+
+    flex-basis:250px;
+
+    flex-shrink:0;
+
+
+    /*----------------------------------------------------
+    flex (Shorthand)
+
+    Definition:
+    Combines
+
+    flex-grow
+    flex-shrink
+    flex-basis
+
+    Syntax
+
+    flex: grow shrink basis;
+
+    Example
+
+    flex: 2 1 250px;
+
+    means
+
+    flex-grow:2;
+    flex-shrink:1;
+    flex-basis:250px;
+
+    -----------------------------------------------------*/
+
+    flex:2 1 250px;
+
+}
