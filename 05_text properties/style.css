@@ -1,0 +1,210 @@
+/* ==========================================
+   CSS TEXT PROPERTIES
+   ==========================================
+
+   Definition:
+   CSS Text Properties are used to control
+   the appearance, alignment, spacing, and
+   decoration of text.
+
+========================================== */
+
+body{
+    font-family: Arial, sans-serif;
+    margin:30px;
+}
+
+h1{
+    text-align:center;
+    color:royalblue;
+}
+
+h2{
+    color:crimson;
+}
+
+/* ==========================================
+   1. TEXT ALIGN
+   ==========================================
+
+   Definition:
+   Specifies the horizontal alignment of text.
+
+   Values:
+   left
+   center
+   right
+   justify
+
+========================================== */
+
+.left{
+    text-align:left;
+}
+
+.center{
+    text-align:center;
+}
+
+.right{
+    text-align:right;
+}
+
+.justify{
+    text-align:justify;
+}
+
+/* ==========================================
+   2. TEXT DECORATION
+   ==========================================
+
+   Definition:
+   Adds decorative lines to text.
+
+   Syntax:
+   text-decoration:
+   line color style thickness;
+
+========================================== */
+
+.underline{
+    text-decoration:underline;
+}
+
+.overline{
+    text-decoration:overline;
+}
+
+.line-through{
+    text-decoration:line-through;
+}
+
+.dashed{
+    text-decoration:underline red dashed 3px;
+}
+
+.dotted{
+    text-decoration:underline blue dotted 3px;
+}
+
+.wavy{
+    text-decoration:underline green wavy 3px;
+}
+
+/* ==========================================
+   3. FONT WEIGHT
+   ==========================================
+
+   Definition:
+   Specifies the thickness (boldness) of text.
+
+   Values:
+   normal
+   bold
+   bolder
+   lighter
+   100 - 900
+
+========================================== */
+
+.normal{
+    font-weight:normal;
+}
+
+.bold{
+    font-weight:bold;
+}
+
+.bolder{
+    font-weight:bolder;
+}
+
+.lighter{
+    font-weight:lighter;
+}
+
+.weight900{
+    font-weight:900;
+}
+
+/* ==========================================
+   4. FONT FAMILY
+   ==========================================
+
+   Definition:
+   Specifies the font style.
+
+========================================== */
+
+.arial{
+    font-family:Arial;
+}
+
+.verdana{
+    font-family:Verdana;
+}
+
+.times{
+    font-family:"Times New Roman";
+}
+
+.cursive{
+    font-family:cursive;
+}
+
+/* ==========================================
+   5. LINE HEIGHT
+   ==========================================
+
+   Definition:
+   Specifies the vertical space between lines.
+
+========================================== */
+
+.line-height{
+    line-height:40px;
+}
+
+/* ==========================================
+   6. TEXT TRANSFORM
+   ==========================================
+
+   Definition:
+   Changes the capitalization of text.
+
+   Values:
+   uppercase
+   lowercase
+   capitalize
+   none
+
+========================================== */
+
+.uppercase{
+    text-transform:uppercase;
+}
+
+.lowercase{
+    text-transform:lowercase;
+}
+
+.capitalize{
+    text-transform:capitalize;
+}
+
+.none{
+    text-transform:none;
+}
+
+/* ==========================================
+   7. LETTER SPACING
+   ==========================================
+
+   Definition:
+   Specifies the space between characters.
+
+========================================== */
+
+.letter-space{
+    letter-spacing:8px;
+}
