@@ -1,0 +1,639 @@
+/*======================================================================
+
+                        CSS GRID NOTES
+
+=======================================================================
+
+Definition
+
+CSS Grid is a TWO-DIMENSIONAL layout system.
+
+Unlike Flexbox (1-Dimensional),
+Grid controls
+
+✔ Rows
+✔ Columns
+
+at the same time.
+
+Grid is mainly used for creating
+complete webpage layouts.
+
+======================================================================*/
+
+/*======================================================================
+
+                        GRID MODEL
+
+=======================================================================
+
+1. Grid Container
+
+The parent element having
+
+display:grid;
+
+is called the Grid Container.
+
+------------------------------------------------------------
+
+2. Grid Item
+
+Every direct child of the Grid Container
+becomes a Grid Item.
+
+------------------------------------------------------------
+
+3. Grid Line
+
+Horizontal and Vertical dividing lines
+of the Grid.
+
+Items are positioned using these lines.
+
+------------------------------------------------------------
+
+4. Grid Track
+
+The space between two Grid Lines.
+
+A Track can be
+
+✔ One Row
+
+or
+
+✔ One Column
+
+------------------------------------------------------------
+
+5. Grid Cell
+
+One single box formed by
+
+1 Row
+
++
+
+1 Column
+
+------------------------------------------------------------
+
+6. Grid Area
+
+One or more Grid Cells
+combined together.
+
+======================================================================*/
+
+
+/*======================================================================
+
+                        PAGE STYLING
+
+======================================================================*/
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+
+}
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#f3f3f3;
+
+}
+
+h1{
+
+    text-align:center;
+
+    margin:20px;
+
+}
+
+/*======================================================================
+
+                        GRID CONTAINER
+
+=======================================================================
+
+Definition
+
+display:grid
+
+converts a normal container
+into a Grid Container.
+
+Without this property,
+none of the Grid properties work.
+
+======================================================================*/
+
+.container{
+
+    width:90%;
+
+    margin:30px auto;
+
+    border:3px solid black;
+
+    background:aliceblue;
+
+    display:grid;
+
+    /*===============================================================
+
+                    grid-template-columns
+
+    ================================================================
+
+    Definition
+
+    Creates columns.
+
+    Syntax
+
+    grid-template-columns:value;
+
+    repeat()
+
+    Definition
+
+    repeat() repeats the same value
+    multiple times.
+
+    Syntax
+
+    repeat(number,value);
+
+    Here
+
+    repeat(4,1fr)
+
+    Creates FOUR equal columns.
+
+    ===============================================================*/
+
+    grid-template-columns:repeat(4,1fr);
+
+
+    /*===============================================================
+
+                    grid-template-rows
+
+    ================================================================
+
+    Definition
+
+    Creates rows.
+
+    Syntax
+
+    grid-template-rows:value;
+
+    Here
+
+    Row 1 = 80px
+
+    Row 2 = 220px
+
+    Row 3 = 140px
+
+    Row 4 = 80px
+
+    ===============================================================*/
+
+    grid-template-rows:
+
+    80px
+    220px
+    140px
+    80px;
+
+    /*===============================================================
+
+                            gap
+
+    ================================================================
+
+    Definition
+
+    Adds spacing between
+
+    Rows
+
+    and
+
+    Columns.
+
+    gap
+
+    is shorthand for
+
+    row-gap
+
+    +
+
+    column-gap
+
+    ===============================================================*/
+
+    gap:15px;
+
+}
+
+/*======================================================================
+
+                        COMMON BOX STYLING
+
+======================================================================*/
+
+.box{
+
+    background:steelblue;
+
+    color:white;
+
+    font-size:1.3rem;
+
+    font-weight:bold;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    border-radius:8px;
+
+}
+
+/*======================================================================
+
+                        grid-column
+
+=======================================================================
+
+Definition
+
+Makes an item occupy
+multiple columns.
+
+Syntax
+
+grid-column:start/end;
+
+Why used here?
+
+A Header usually occupies
+the full width of the webpage.
+
+======================================================================*/
+
+.header{
+
+    background:#8e44ad;
+
+    grid-column:1/5;
+
+}
+
+/*======================================================================
+
+                        grid-row
+
+=======================================================================
+
+Definition
+
+Makes an item occupy
+multiple rows.
+
+Syntax
+
+grid-row:start/end;
+
+Why used here?
+
+A Sidebar generally remains taller
+than other sections.
+
+======================================================================*/
+
+.sidebar{
+
+    background:#16a085;
+
+    grid-row:2/4;
+
+}
+
+.main{
+
+    background:#2980b9;
+
+}
+
+.card1{
+
+    background:#f39c12;
+
+}
+
+.card2{
+
+    background:#e67e22;
+
+}
+
+.card3{
+
+    background:#c0392b;
+
+}
+
+.footer{
+
+    background:#2c3e50;
+
+    grid-column:1/5;
+
+}
+
+/*======================================================================
+
+                    GRID ALIGNMENT PROPERTIES
+
+=======================================================================
+
+Grid alignment properties are divided into
+two categories.
+
+------------------------------------------------------------
+
+1. Container Properties
+
+These affect ALL Grid Items.
+
+✔ justify-items
+✔ align-items
+✔ place-items
+
+------------------------------------------------------------
+
+2. Item Properties
+
+These affect ONLY ONE selected Grid Item.
+
+✔ justify-self
+✔ align-self
+✔ place-self
+
+======================================================================*/
+
+/*======================================================================
+
+                        justify-items
+
+=======================================================================
+
+Definition
+
+Aligns ALL Grid Items horizontally
+inside their own Grid Cells.
+
+Syntax
+
+justify-items:value;
+
+Values
+
+start
+center
+end
+stretch (default)
+
+Why used here?
+
+Every Grid Item is horizontally centered
+inside its own Grid Cell.
+
+======================================================================*/
+
+.container{
+
+    justify-items:center;
+
+}
+
+/*======================================================================
+
+                        align-items
+
+=======================================================================
+
+Definition
+
+Aligns ALL Grid Items vertically
+inside their own Grid Cells.
+
+Syntax
+
+align-items:value;
+
+Values
+
+start
+center
+end
+stretch (default)
+
+Why used here?
+
+Every Grid Item is vertically centered
+inside its own Grid Cell.
+
+======================================================================*/
+
+.container{
+
+    align-items:center;
+
+}
+
+/*======================================================================
+
+                        place-items
+
+=======================================================================
+
+Definition
+
+Shorthand Property
+
+Combines
+
+align-items
+
++
+
+justify-items
+
+Syntax
+
+place-items:
+align-items justify-items;
+
+Example
+
+place-items:center center;
+
+Note
+
+This project already uses
+
+justify-items
+
+and
+
+align-items
+
+separately
+
+because they are individual syllabus concepts.
+
+Therefore
+
+place-items is shown below as an equivalent shorthand.
+
+======================================================================*/
+
+.container{
+
+    place-items:center center;
+
+}
+
+/*======================================================================
+
+                        justify-self
+
+=======================================================================
+
+Definition
+
+Aligns ONE Grid Item horizontally
+inside its Grid Cell.
+
+Overrides
+
+justify-items
+
+for that item only.
+
+Syntax
+
+justify-self:value;
+
+Why used here?
+
+Card 2 moves to the RIGHT
+while every other item remains centered.
+
+======================================================================*/
+
+.card2{
+
+    justify-self:end;
+
+}
+
+/*======================================================================
+
+                        align-self
+
+=======================================================================
+
+Definition
+
+Aligns ONE Grid Item vertically
+inside its Grid Cell.
+
+Overrides
+
+align-items
+
+for that item only.
+
+Syntax
+
+align-self:value;
+
+Why used here?
+
+Card 3 moves to the TOP
+while all other Grid Items remain centered.
+
+======================================================================*/
+
+.card3{
+
+    align-self:start;
+
+}
+
+/*======================================================================
+
+                        place-self
+
+=======================================================================
+
+Definition
+
+Shorthand Property
+
+Combines
+
+align-self
+
++
+
+justify-self
+
+Syntax
+
+place-self:
+align-self justify-self;
+
+Why used here?
+
+The Main Content box
+
+Vertical Alignment
+↓
+
+End
+
+Horizontal Alignment
+↓
+
+Center
+
+======================================================================*/
+
+.main{
+
+    place-self:end center;
+
+}
+
+
+
+
+
