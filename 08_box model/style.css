@@ -1,0 +1,170 @@
+/* ==========================================================
+                    CSS BOX MODEL
+=============================================================
+
+Definition:
+Every HTML element is treated as a rectangular box.
+
+The CSS Box Model consists of four parts:
+
+        +---------------------------+
+        |         Margin            |
+        |  +---------------------+  |
+        |  |      Border         |  |
+        |  | +-----------------+ |  |
+        |  | |     Padding     | |  |
+        |  | | +-------------+ | |  |
+        |  | | |   Content   | | |  |
+        |  | | +-------------+ | |  |
+        |  | +-----------------+ |  |
+        |  +---------------------+  |
+        +---------------------------+
+
+1. Content
+2. Padding
+3. Border
+4. Margin
+
+========================================================== */
+
+body{
+    font-family: Arial, sans-serif;
+    margin:30px;
+}
+
+h1{
+    text-align:center;
+    color:royalblue;
+}
+
+h2{
+    color:crimson;
+}
+
+/* ==========================================================
+1. CONTENT
+=============================================================
+
+Definition:
+The content area is where text, images,
+or other elements are displayed.
+
+Properties:
+width
+height
+
+========================================================== */
+
+.box{
+
+    width:400px;
+    height:180px;
+
+    background-color:lightpink;
+
+    /* ======================================================
+       2. BORDER
+       ======================================================
+
+       Definition:
+       The border surrounds the padding and content.
+
+       Syntax:
+       border: width style color;
+
+       Styles:
+       solid
+       dashed
+       dotted
+       double
+       groove
+       ridge
+
+    ====================================================== */
+
+    border:5px solid black;
+
+    border-top:5px dashed crimson;
+
+    /* ======================================================
+       3. BORDER RADIUS
+       ======================================================
+
+       Definition:
+       Rounds the corners of an element.
+
+       Syntax:
+       border-radius:value;
+
+    ====================================================== */
+
+    border-radius:20px;
+
+    /* ======================================================
+       4. PADDING
+       ======================================================
+
+       Definition:
+       Space between the content and border.
+
+       Syntax:
+       padding:20px;
+
+       Shorthand:
+
+       padding:20px;
+
+       padding:20px 40px;
+
+       padding:20px 30px 40px;
+
+       padding:20px 30px 40px 50px;
+
+    ====================================================== */
+
+    padding:20px;
+
+    /* ======================================================
+       5. MARGIN
+       ======================================================
+
+       Definition:
+       Space outside the border.
+
+       Used to separate elements.
+
+       Syntax:
+       margin:20px;
+
+    ====================================================== */
+
+    margin:30px auto;
+
+    /* Center align */
+
+    text-align:justify;
+}
+
+/* ==========================================================
+BUTTON
+========================================================== */
+
+button{
+
+    background-color:aquamarine;
+
+    border:2px solid black;
+
+    border-radius:8px;
+
+    padding:10px 25px;
+
+    cursor:pointer;
+}
+
+button:hover{
+
+    background-color:black;
+
+    color:white;
+}
