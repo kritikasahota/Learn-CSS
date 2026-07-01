@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors & Pseudo Classes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>CSS Selectors & Pseudo Classes</h1>
+
+    <hr>
+
+    <!-- ==========================================
+         1. UNIVERSAL SELECTOR
+    =========================================== -->
+
+    <h2>Universal Selector (*)</h2>
+
+    <p>This paragraph is affected by the universal selector.</p>
+
+    <button>Universal Button</button>
+
+    <hr>
+
+    <!-- ==========================================
+         2. ELEMENT SELECTOR
+    =========================================== -->
+
+    <h2>Element Selector</h2>
+
+    <h3>This is Heading 3</h3>
+
+    <h3>Another Heading 3</h3>
+
+    <hr>
+
+    <!-- ==========================================
+         3. ID SELECTOR
+    =========================================== -->
+
+    <h2>ID Selector</h2>
+
+    <button id="login">Login</button>
+
+    <button id="signup">Sign Up</button>
+
+    <hr>
+
+    <!-- ==========================================
+         4. CLASS SELECTOR
+    =========================================== -->
+
+    <h2>Class Selector</h2>
+
+    <button class="upvote">+ Upvote</button>
+
+    <button class="upvote">+ Upvote</button>
+
+    <hr>
+
+    <!-- ==========================================
+         5. DESCENDANT SELECTOR
+    =========================================== -->
+
+    <h2>Descendant Selector</h2>
+
+    <p class="post">
+        Rahul
+        <a href="#">Follow</a>
+    </p>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+    </nav>
+
+    <hr>
+
+    <!-- ==========================================
+         6. CHILD SELECTOR
+    =========================================== -->
+
+    <h2>Child Selector</h2>
+
+    <div class="parent">
+
+        <input type="text" placeholder="Direct Child">
+
+        <section>
+            <input type="text" placeholder="Not a Direct Child">
+        </section>
+
+    </div>
+
+    <hr>
+
+    <!-- ==========================================
+         7. ADJACENT SIBLING
+    =========================================== -->
+
+    <h2>Adjacent Sibling Selector</h2>
+
+    <p>
+        This paragraph is immediately followed
+        by an H3.
+    </p>
+
+    <h3>Adjacent Heading</h3>
+
+    <button class="upvote">+ Upvote</button>
+
+    <button>Answer</button>
+
+    <hr>
+
+    <!-- ==========================================
+         8. ATTRIBUTE SELECTOR
+    =========================================== -->
+
+    <h2>Attribute Selector</h2>
+
+    <input type="text" placeholder="Username">
+
+    <br><br>
+
+    <input type="password" placeholder="Password">
+
+    <hr>
+
+    <!-- ==========================================
+         PSEUDO CLASSES
+    =========================================== -->
+
+    <h2>Pseudo Classes</h2>
+
+    <button>Hover Me</button>
+
+    <button>Click Me</button>
+
+    <br><br>
+
+    <input type="radio" id="yes" name="choice">
+
+    <label for="yes">Yes</label>
+
+    <input type="radio" id="no" name="choice">
+
+    <label for="no">No</label>
+
+    <br><br>
+
+    <p class="post">First Paragraph</p>
+
+    <p class="post">Second Paragraph (nth-of-type)</p>
+
+    <p class="post">Third Paragraph</p>
+
+    <hr>
+
+    <!-- ==========================================
+         PSEUDO ELEMENTS
+    =========================================== -->
+
+    <h2>Pseudo Elements</h2>
+
+    <p class="demo">
+        Lorem ipsum dolor sit amet consectetur
+        adipisicing elit. Quaerat necessitatibus
+        aspernatur accusantium, deserunt illum
+        minus eaque, dignissimos harum dolorem
+        amet consequatur.
+    </p>
+
+</body>
+</html>

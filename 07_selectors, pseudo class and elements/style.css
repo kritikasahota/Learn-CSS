@@ -1,0 +1,303 @@
+/* ==========================================================
+                    CSS SELECTORS
+=============================================================
+
+Definition:
+A CSS Selector is used to select HTML elements
+that you want to style.
+
+Syntax:
+selector{
+    property: value;
+}
+
+========================================================== */
+
+
+/* ==========================================================
+1. UNIVERSAL SELECTOR (*)
+=============================================================
+
+Definition:
+The Universal Selector selects ALL elements
+present on the webpage.
+
+Syntax:
+*{
+    property:value;
+}
+
+*/
+
+*{
+    font-family: "Courier New", Courier, monospace;
+}
+
+
+/* ==========================================================
+2. ELEMENT SELECTOR
+=============================================================
+
+Definition:
+Selects all HTML elements of the specified type.
+
+Syntax:
+element{
+    property:value;
+}
+
+Examples:
+h1
+p
+div
+button
+
+*/
+
+h1{
+    color:#b92b27;
+}
+
+h3{
+    color:purple;
+}
+
+
+/* ==========================================================
+3. ID SELECTOR (#)
+=============================================================
+
+Definition:
+Selects one unique element using its id.
+
+Syntax:
+#idName{
+    property:value;
+}
+
+Example:
+<button id="login">
+
+*/
+
+#login{
+    background-color:white;
+}
+
+#signup{
+    background-color:#b92b27;
+    color:white;
+}
+
+
+/* ==========================================================
+4. CLASS SELECTOR (.)
+=============================================================
+
+Definition:
+Selects all elements having the specified class.
+
+Syntax:
+.className{
+    property:value;
+}
+
+*/
+
+.upvote{
+    background-color:green;
+    color:white;
+}
+
+
+/* ==========================================================
+5. DESCENDANT SELECTOR (space)
+=============================================================
+
+Definition:
+Selects all descendants (children, grandchildren,
+etc.) inside a parent element.
+
+Syntax:
+parent child{
+    property:value;
+}
+
+*/
+
+.post a{
+    color:purple;
+    background-color:khaki;
+}
+
+nav a{
+    color:hotpink;
+}
+
+
+/* ==========================================================
+6. CHILD SELECTOR (>)
+=============================================================
+
+Definition:
+Selects ONLY the direct child of a parent.
+
+Syntax:
+parent > child
+
+*/
+
+div > input{
+    background-color:darksalmon;
+}
+
+
+/* ==========================================================
+7. ADJACENT SIBLING SELECTOR (+)
+=============================================================
+
+Definition:
+Selects the immediate next sibling.
+
+Syntax:
+element1 + element2
+
+*/
+
+p + h3{
+    text-decoration:underline;
+}
+
+.upvote + button{
+    background-color:skyblue;
+    color:darkblue;
+}
+
+
+/* ==========================================================
+8. ATTRIBUTE SELECTOR
+=============================================================
+
+Definition:
+Selects elements based on their attributes.
+
+Syntax:
+element[attribute]
+
+element[attribute="value"]
+
+*/
+
+input[type="text"]{
+    color:red;
+}
+
+input[type="password"]{
+    color:green;
+}
+
+input[type]{
+    background-color:ghostwhite;
+}
+
+
+/* ==========================================================
+                CSS PSEUDO CLASSES (:)
+=============================================================
+
+Definition:
+Pseudo-classes define a special state of
+an element.
+
+Syntax:
+selector:pseudo-class
+
+Examples:
+:hover
+:active
+:checked
+:nth-child()
+
+========================================================== */
+
+
+/* Mouse pointer over element */
+
+button:hover{
+    background-color:black;
+    color:white;
+}
+
+
+/* While clicking */
+
+button:active{
+    background-color:hotpink;
+    color:black;
+}
+
+
+/* Active paragraph */
+
+p:active{
+    color:green;
+    font-weight:bold;
+}
+
+
+/* Checked radio button */
+
+input[type="radio"]:checked + label{
+    color:red;
+    font-weight:bold;
+}
+
+
+/* Selects the 2nd .post paragraph */
+
+.post:nth-of-type(2){
+    background-color:darkgoldenrod;
+}
+
+
+
+/* ==========================================================
+                CSS PSEUDO ELEMENTS (::)
+=============================================================
+
+Definition:
+Pseudo-elements style a specific part
+of an element.
+
+Syntax:
+selector::pseudo-element
+
+Examples:
+::first-letter
+::first-line
+::selection
+::before
+::after
+
+========================================================== */
+
+
+/* First letter */
+
+h1::first-letter{
+    color:cornflowerblue;
+}
+
+
+/* First line */
+
+p::first-line{
+    color:blue;
+}
+
+
+/* Selected text */
+
+p::selection{
+    background-color:#c3cd32;
+}
