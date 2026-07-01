@@ -1,0 +1,11 @@
+div{
+    height: 150px;
+    width: 300px;
+    background-color: gray;
+    border: 5px black dotted;
+    margin-top: 20px;
+    margin-right: 1 rem;
+    margin-bottom: 40px;
+    margin-left: 2 rem;
+    padding: 1 rem;
+}
