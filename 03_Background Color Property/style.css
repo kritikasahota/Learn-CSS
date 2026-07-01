@@ -1,0 +1,23 @@
+/* Name  */
+body{
+    background-color:indigo;
+}
+
+button{
+    color:blueviolet;
+    background-color: aquamarine;
+}
+
+/* RGB Color System */
+h1{
+    color: rgb(80, 245, 80);
+}
+
+p{
+    color: rgb(65, 204, 65);
+}
+
+/* HEXADECIMAL color system */
+p{
+    color: #e2c7e2;
+}
