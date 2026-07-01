@@ -1,0 +1,278 @@
+/*=========================================================
+                    CSS TRANSITION
+===========================================================
+
+Definition:
+A CSS Transition creates a smooth animation
+between two states of an element.
+
+Without transition:
+Property changes instantly.
+
+With transition:
+Property changes gradually.
+
+Syntax:
+
+transition:
+property duration timing-function delay;
+
+Example:
+
+transition: width 2s ease 1s;
+
+=========================================================*/
+
+
+body{
+
+    font-family:Arial, Helvetica, sans-serif;
+
+    background:#f4f4f4;
+
+    text-align:center;
+}
+
+
+.container{
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+    gap:30px;
+
+    margin-top:40px;
+}
+
+
+/*=========================================================
+                COMMON BOX STYLING
+=========================================================*/
+
+.box{
+
+    width:120px;
+
+    height:120px;
+
+    background:cadetblue;
+
+    color:white;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    font-weight:bold;
+
+    transition-duration:1s;
+}
+
+
+/*=========================================================
+1. Margin Transition
+===========================================================
+
+Animates only margin-top.
+
+*/
+
+.box1{
+
+    transition-property:margin-top;
+
+    transition-duration:1s;
+
+    transition-timing-function:ease-in;
+}
+
+.box1:hover{
+
+    margin-top:50px;
+}
+
+
+/*=========================================================
+2. Width Transition
+=========================================================*/
+
+.box2{
+
+    transition:width 1s linear;
+}
+
+.box2:hover{
+
+    width:200px;
+}
+
+
+/*=========================================================
+3. Background Color Transition
+=========================================================*/
+
+.box3{
+
+    transition:background-color 1s ease;
+}
+
+.box3:hover{
+
+    background:pink;
+}
+
+
+/*=========================================================
+4. Transform Transition
+=========================================================*/
+
+.box4{
+
+    transition:transform 1s ease-in-out;
+}
+
+.box4:hover{
+
+    transform:rotate(45deg);
+}
+
+
+/*=========================================================
+5. Opacity Transition
+=========================================================*/
+
+.box5{
+
+    transition:opacity 1.5s;
+}
+
+.box5:hover{
+
+    opacity:0.3;
+}
+
+
+/*=========================================================
+6. Transition All
+===========================================================
+
+"all" means every changing property
+will animate.
+
+=========================================================*/
+
+.box6{
+
+    transition:all 1s ease;
+}
+
+.box6:hover{
+
+    background:tomato;
+
+    transform:scale(1.2);
+
+    border-radius:50%;
+
+    opacity:0.6;
+}
+
+
+
+/*=========================================================
+                TIMING FUNCTIONS
+===========================================================
+
+1. ease
+   Starts slow → Fast → Slow
+
+2. linear
+   Same speed throughout
+
+3. ease-in
+   Slow start → Fast end
+
+4. ease-out
+   Fast start → Slow end
+
+5. ease-in-out
+   Slow → Fast → Slow
+
+=========================================================*/
+
+
+/*=========================================================
+                IMPORTANT POINTS
+===========================================================
+
+✔ Transition needs TWO states.
+
+Example:
+
+.box{
+    width:100px;
+}
+
+.box:hover{
+    width:200px;
+}
+
+Without :hover or another state,
+transition will not work.
+
+--------------------------------------------
+
+✔ Only properties mentioned in
+transition are animated.
+
+Example:
+
+transition:width 1s;
+
+Only width changes smoothly.
+
+--------------------------------------------
+
+✔ transition:all 1s;
+
+Animates every changing property.
+
+--------------------------------------------
+
+✔ Transition works only when the
+property value changes.
+
+--------------------------------------------
+
+✔ For continuous animations,
+use:
+
+@keyframes
+animation
+
+instead of transition.
+
+=========================================================*/
+
+
+/*=========================================================
+                QUICK REVISION
+
+transition-property
+→ Which property to animate.
+
+transition-duration
+→ Animation time.
+
+transition-timing-function
+→ Animation speed.
+
+transition-delay
+→ Waiting time before animation starts.
+
+=========================================================*/
