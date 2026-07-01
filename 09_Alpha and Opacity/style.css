@@ -1,0 +1,80 @@
+/*----------------------------------------------------
+  ALPHA CHANNEL AND OPACITY
+------------------------------------------------------
+
+Alpha Channel:
+- Alpha channel controls the transparency of a color.
+- It is used with the rgba() function.
+- The alpha value ranges from 0 to 1.
+    0   = Completely Transparent
+    0.5 = 50% Transparent
+    1   = Completely Visible
+- It affects ONLY the background color.
+- Text and other content remain fully visible.
+
+Syntax:
+background-color: rgba(red, green, blue, alpha);
+
+
+Opacity:
+- Opacity controls the transparency of the entire element.
+- The value ranges from 0 to 1.
+    0   = Invisible
+    0.5 = 50% Transparent
+    1   = Fully Visible
+- It affects the background, text, border, images,
+  and all child elements.
+
+Syntax:
+opacity: value;
+
+----------------------------------------------------*/
+
+div{
+    width: 120px;
+    height: 120px;
+    color: white;
+    margin: 25px;
+    padding: 25px;
+    display: inline-block;
+    text-align: center;
+    line-height: 70px;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/*==========================
+   ALPHA CHANNEL EXAMPLE
+============================
+
+rgba(255,0,0,0.5)
+
+255 = Red
+0   = Green
+0   = Blue
+0.5 = 50% transparency
+
+Only the background becomes transparent.
+The text remains fully visible.
+*/
+
+#alpha{
+    background-color: rgba(255, 0, 0, 0.5);
+}
+
+
+/*==========================
+      OPACITY EXAMPLE
+============================
+
+opacity: 0.5;
+
+Makes the entire element 50% transparent.
+Background, text, border, and everything
+inside the element become transparent.
+*/
+
+#opacity{
+    background-color: blue;
+    opacity: 0.5;
+}
