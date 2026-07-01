@@ -1,0 +1,35 @@
+#circle{
+    width: 400px;
+    height: 400px;
+    background-color: #ffa511;
+    margin : 100px auto;
+    border-radius: 50%;
+    position: relative;
+}
+
+#smile{
+    height: 75px;
+    width: 200px;
+    border-radius: 0 0  50px 50px;
+    bottom: 70px;
+    left: 100px;
+    background-color:brown;
+    position:absolute;
+}
+
+.left-eye, .right-eye{
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-color: black;
+    top: 100px;
+    position: absolute;
+}
+
+.left-eye{
+    left: 90px;
+}
+
+.right-eye{
+    right: 90px;
+}
