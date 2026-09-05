@@ -2,13 +2,8 @@
    Box Shadow
    ===========================================
 
-   Definition:
-   The box-shadow property is used to add a shadow
-   around an HTML element.
-
-   It makes elements look more attractive and gives
-   them a 3D or elevated effect.
-
+   The box-shadow property is used to add a shadow around an HTML element.
+   It makes elements look more attractive and gives them a 3D or elevated effect.
    Syntax:
    box-shadow: horizontal-offset vertical-offset blur-radius spread-radius color;
 =========================================== */
@@ -34,8 +29,7 @@ div{
    Hover Effect
    ===========================================
 
-   On hover, the shadow becomes larger,
-   creating a lifting effect.
+   On hover, the shadow becomes larger, creating a lifting effect.
 
 =========================================== */
 
