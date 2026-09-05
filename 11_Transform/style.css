@@ -1,20 +1,15 @@
 /* ===========================================
    CSS Transform Property
-   ===========================================
+==============================================
 
-   Definition:
-   The transform property is used to change the
-   position, size, or shape of an element
-   without affecting the layout of other elements.
+The transform property is used to change the position, size, or shape of an element without affecting the layout of other elements.
 
-   Syntax:
-   transform: transform-function();
-
-   Common Transform Functions:
-   1. rotate()
-   2. scale()
-   3. translate()
-   4. skew()
+Syntax: transform: transform-function();
+Common Transform Functions:
+1. rotate()
+2. scale()
+3. translate()
+4. skew()
 
 =========================================== */
 
@@ -35,19 +30,15 @@ div{
 #one{
     background-color: crimson;
 }
-
 #two{
     background-color: royalblue;
 }
-
 #three{
     background-color: seagreen;
 }
-
 #four{
     background-color: darkorange;
 }
-
 #five{
     background-color: purple;
 }
@@ -55,38 +46,31 @@ div{
 
 /* ===========================================
    1. ROTATE
-   ===========================================
+==============================================
 
-   Definition:
-   Rotates an element by the specified angle.
+Rotates an element by the specified angle.
 
-   Positive value  -> Clockwise
-   Negative value  -> Anti-clockwise
+Positive value  -> Clockwise
+Negative value  -> Anti-clockwise
 
-   Syntax:
-   transform: rotate(angle);
-
-   Example:
-   rotate(45deg)
+Syntax: transform: rotate(angle);
+Example: rotate(45deg)
 =========================================== */
 
 #one:hover{
     transform: rotate(45deg);
 }
 
-
 /* ===========================================
    2. SCALE
-   ===========================================
+==============================================
 
-   Definition:
-   Changes the size of an element.
-
+Changes the size of an element.
    scale(1)   -> Original size
    scale(2)   -> Twice the size
    scale(0.5) -> Half the size
 
-   Syntax:
+Syntax:
    transform: scale(x);
    transform: scale(x, y);
 
@@ -99,19 +83,16 @@ div{
 
 /* ===========================================
    3. TRANSLATE
-   ===========================================
+==============================================
 
-   Definition:
-   Moves an element from its current position.
-
+Moves an element from its current position.
    Positive X -> Right
    Negative X -> Left
 
    Positive Y -> Down
    Negative Y -> Up
 
-   Syntax:
-   transform: translate(x, y);
+   Syntax: transform: translate(x, y);
 
 =========================================== */
 
@@ -122,13 +103,10 @@ div{
 
 /* ===========================================
    4. SKEW
-   ===========================================
+==============================================
 
-   Definition:
-   Tilts (slants) an element along the X-axis
-   or Y-axis.
-
-   Syntax:
+Tilts (slants) an element along the X-axis or Y-axis.
+Syntax:
    transform: skew(angle);
    transform: skew(x-angle, y-angle);
 
@@ -141,15 +119,12 @@ div{
 
 /* ===========================================
    5. MULTIPLE TRANSFORMS
-   ===========================================
+==============================================
 
-   Multiple transform functions can be applied
-   together.
+Multiple transform functions can be applied together.
+They are executed from RIGHT to LEFT.
 
-   They are executed from RIGHT to LEFT.
-
-   Syntax:
-   transform: rotate() scale() translate() skew();
+Syntax: transform: rotate() scale() translate() skew();
 
 =========================================== */
 
