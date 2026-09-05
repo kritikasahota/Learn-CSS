@@ -1,11 +1,7 @@
 /* ==========================================
    CSS TEXT PROPERTIES
-   ==========================================
-
-   Definition:
-   CSS Text Properties are used to control
-   the appearance, alignment, spacing, and
-   decoration of text.
+=============================================
+CSS Text Properties are used to control the appearance, alignment, spacing, and decoration of text.
 
 ========================================== */
 
@@ -25,16 +21,9 @@ h2{
 
 /* ==========================================
    1. TEXT ALIGN
-   ==========================================
-
-   Definition:
-   Specifies the horizontal alignment of text.
-
-   Values:
-   left
-   center
-   right
-   justify
+=============================================
+Specifies the horizontal alignment of text.
+Values: left, center, right, justify
 
 ========================================== */
 
@@ -56,12 +45,11 @@ h2{
 
 /* ==========================================
    2. TEXT DECORATION
-   ==========================================
+=============================================
 
-   Definition:
-   Adds decorative lines to text.
+Adds decorative lines to text.
 
-   Syntax:
+Syntax:
    text-decoration:
    line color style thickness;
 
@@ -93,17 +81,10 @@ h2{
 
 /* ==========================================
    3. FONT WEIGHT
-   ==========================================
+=============================================
+Specifies the thickness (boldness) of text.
 
-   Definition:
-   Specifies the thickness (boldness) of text.
-
-   Values:
-   normal
-   bold
-   bolder
-   lighter
-   100 - 900
+Values: normal, bold, bolder, lighter, 100 - 900
 
 ========================================== */
 
@@ -129,10 +110,8 @@ h2{
 
 /* ==========================================
    4. FONT FAMILY
-   ==========================================
-
-   Definition:
-   Specifies the font style.
+=============================================
+Specifies the font style.
 
 ========================================== */
 
@@ -154,10 +133,8 @@ h2{
 
 /* ==========================================
    5. LINE HEIGHT
-   ==========================================
-
-   Definition:
-   Specifies the vertical space between lines.
+=============================================
+Specifies the vertical space between lines.
 
 ========================================== */
 
@@ -167,16 +144,9 @@ h2{
 
 /* ==========================================
    6. TEXT TRANSFORM
-   ==========================================
-
-   Definition:
-   Changes the capitalization of text.
-
-   Values:
-   uppercase
-   lowercase
-   capitalize
-   none
+=============================================
+Changes the capitalization of text.
+Values: uppercase, lowercase, capitalize, none
 
 ========================================== */
 
@@ -198,10 +168,8 @@ h2{
 
 /* ==========================================
    7. LETTER SPACING
-   ==========================================
-
-   Definition:
-   Specifies the space between characters.
+=============================================
+Specifies the space between characters.
 
 ========================================== */
 
