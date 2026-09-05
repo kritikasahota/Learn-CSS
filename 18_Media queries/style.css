@@ -4,11 +4,9 @@
 
 /*
 Definition:
-A Media Query allows CSS to apply different styles
-depending on the device or screen characteristics.
+A Media Query allows CSS to apply different styles depending on the device or screen characteristics.
 
 Syntax:
-
 @media (condition){
     selector{
         property:value;
@@ -30,8 +28,7 @@ etc.
 ======================================================*/
 
 /*
-These styles are applied first.
-If no media query matches, these styles remain active.
+These styles are applied first. If no media query matches, these styles remain active.
 */
 
 body{
@@ -50,17 +47,13 @@ h1{
     width:500px;
     height:220px;
     margin:40px auto;
-
     background-color:steelblue;
     color:white;
-
     font-size:28px;
     font-weight:bold;
-
     display:flex;
     justify-content:center;
     align-items:center;
-
     border-radius:15px;
     transition:0.5s;
 }
@@ -71,83 +64,54 @@ h1{
 ======================================================*/
 
 /*
-Viewport:
-The visible area of the browser screen.
-
-width:
-Checks the width of the viewport.
-
-Example:
-@media (max-width:700px)
-
-Meaning:
-Apply these styles when viewport width is
-700px OR LESS.
+Viewport: The visible area of the browser screen.
+width: Checks the width of the viewport.
+Example: @media (max-width:700px)
+Meaning: Apply these styles when viewport width is 700px OR LESS.
 */
 
-
 @media (max-width:900px){
-
     body{
         background-color:#ffeaa7;
     }
-
     .box{
         width:350px;
         height:180px;
-
         background-color:tomato;
-
         font-size:24px;
     }
-
 }
 
-
 /*
-When viewport becomes 600px or smaller,
-CSS below will override previous styles.
+When viewport becomes 600px or smaller, CSS below will override previous styles.
 */
 
 @media (max-width:600px){
-
     body{
         background-color:#81ecec;
     }
-
     .box{
         width:250px;
         height:150px;
-
         background-color:mediumseagreen;
-
         font-size:20px;
     }
-
 }
 
-
 /*
-min-width means:
-Apply styles when viewport width is
-AT LEAST the given value.
+min-width means: Apply styles when viewport width is AT LEAST the given value.
 */
 
 @media (min-width:1200px){
-
     body{
         background-color:#dfe6e9;
     }
-
     .box{
         width:650px;
         height:250px;
-
         background-color:purple;
-
         font-size:34px;
     }
-
 }
 
 
@@ -156,11 +120,9 @@ AT LEAST the given value.
 ======================================================*/
 
 /*
-orientation:
-Checks how the device is being held.
+orientation: Checks how the device is being held.
 
 Possible values:
-
 1. portrait
    Height > Width
 
@@ -174,30 +136,24 @@ Mostly useful for phones and tablets.
 /*---------------- Portrait ----------------*/
 
 @media (orientation:portrait){
-
     body{
         border:8px solid crimson;
     }
-
     .box{
         border-radius:40px;
     }
-
 }
 
 
 /*---------------- Landscape ----------------*/
 
 @media (orientation:landscape){
-
     body{
         border:8px solid darkgreen;
     }
-
     .box{
         letter-spacing:3px;
     }
-
 }
 
 /*====================================================
@@ -205,49 +161,33 @@ Mostly useful for phones and tablets.
 ======================================================*/
 
 /*
-You can combine multiple conditions using the
-AND operator.
+You can combine multiple conditions using the AND operator.
 
 Syntax:
-
 @media (condition1) and (condition2){
     CSS
 }
 
-Meaning:
-The CSS will apply ONLY when BOTH conditions
-are true.
+Meaning: The CSS will apply ONLY when BOTH conditions are true.
 
-Example:
-@media (min-width:200px) and (max-width:300px)
+Example: @media (min-width:200px) and (max-width:300px)
 
-Meaning:
-Viewport width must be:
-✔ 200px or larger
-AND
-✔ 300px or smaller
-
-So, the styles apply only between
-200px and 300px.
+Meaning: Viewport width must be: 200px or larger AND 300px or smaller
+So, the styles apply only between 200px and 300px.
 */
 
 @media (min-width:200px) and (max-width:300px){
-
     body{
         background-color:lightcoral;
     }
-
     .box{
         width:180px;
         height:120px;
-
         background-color:darkred;
         color:white;
-
         font-size:16px;
         border-radius:50px;
     }
-
 }
 
 
