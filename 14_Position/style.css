@@ -2,16 +2,12 @@
                 CSS POSITION PROPERTY
 ===========================================================
 
-Definition:
-The position property specifies how an
-HTML element is positioned on a webpage.
+The position property specifies how an HTML element is positioned on a webpage.
 
 Syntax:
-
 position: value;
 
 Values:
-
 1. static
 2. relative
 3. absolute
@@ -20,237 +16,133 @@ Values:
 
 =========================================================*/
 
-body{
-
-    font-family:Arial, Helvetica, sans-serif;
-
-    margin:30px;
-
-    background:#f5f5f5;
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 30px;
+  background: #f5f5f5;
 }
 
-h1{
-
-    text-align:center;
-
-    color:royalblue;
+h1 {
+  text-align: center;
+  color: royalblue;
 }
 
-h2{
-
-    color:crimson;
+h2 {
+  color: crimson;
 }
 
-.note{
-
-    text-align:center;
-
-    margin-bottom:40px;
+.note {
+  text-align: center;
+  margin-bottom: 40px;
 }
-
 
 /*=========================================================
                 COMMON BOX STYLING
 =========================================================*/
 
-.box{
-
-    width:180px;
-
-    height:80px;
-
-    color:white;
-
-    font-size:20px;
-
-    font-weight:bold;
-
-    display:flex;
-
-    justify-content:center;
-
-    align-items:center;
-
-    border:2px solid black;
-
-    margin:20px;
+.box {
+  width: 180px;
+  height: 80px;
+  color: white;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid black;
+  margin: 20px;
 }
-
-
 
 /*=========================================================
 1. STATIC
 ===========================================================
 
-Definition:
-Default position of every HTML element.
-
-Follows the normal document flow.
-
-top, left, right, bottom
-DO NOT work.
+Definition: Default position of every HTML element. Follows the normal document flow.
+top, left, right, bottom DO NOT work.
 
 =========================================================*/
 
-.static{
-
-    position:static;
-
-    background:crimson;
+.static {
+  position: static;
+  background: crimson;
 }
-
-
 
 /*=========================================================
 2. RELATIVE
 ===========================================================
-
-Definition:
-Moves the element relative to
-its original position.
-
+Definition: Moves the element relative to its original position.
 The original space remains reserved.
 
 =========================================================*/
 
-.relative{
-
-    position:relative;
-
-    top:20px;
-
-    left:60px;
-
-    background:royalblue;
+.relative {
+  position: relative;
+  top: 20px;
+  left: 60px;
+  background: royalblue;
 }
-
-
 
 /*=========================================================
 3. ABSOLUTE
 ===========================================================
 
-Definition:
-Positioned relative to the nearest
-positioned ancestor.
-
-If no positioned parent exists,
-it is positioned relative to the webpage.
+Definition: Positioned relative to the nearest positioned ancestor.
+If no positioned parent exists, it is positioned relative to the webpage.
 
 =========================================================*/
 
-.parent{
-
-    position:relative;
-
-    width:500px;
-
-    height:220px;
-
-    border:3px solid black;
-
-    background:#ddd;
-
-    margin:20px;
-
-    padding:20px;
-
-    font-size:22px;
-
-    font-weight:bold;
+.parent {
+  position: relative;
+  width: 500px;
+  height: 220px;
+  border: 3px solid black;
+  background: #ddd;
+  margin: 20px;
+  padding: 20px;
+  font-size: 22px;
+  font-weight: bold;
 }
 
-.absolute{
-
-    position:absolute;
-
-    top:30px;
-
-    right:30px;
-
-    background:seagreen;
+.absolute {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+  background: seagreen;
 }
-
-
 
 /*=========================================================
 4. STICKY
 ===========================================================
 
-Definition:
-Acts like relative until the
-scroll reaches a specified position.
-
-Then behaves like fixed.
-
-Requires:
-top, left, right or bottom.
+Definition: Acts like relative until the scroll reaches a specified position. Then behaves like fixed.
+Requires: top, left, right or bottom.
 
 =========================================================*/
 
-.sticky{
-
-    position:sticky;
-
-    top:10px;
-
-    background:purple;
+.sticky {
+  position: sticky;
+  top: 10px;
+  background: purple;
 }
-
-
 
 /*=========================================================
 5. FIXED
 ===========================================================
-
-Definition:
-Positioned relative to the browser window.
-
-Remains fixed while scrolling.
+Definition: Positioned relative to the browser window. Remains fixed while scrolling.
 
 =========================================================*/
 
-.fixed{
-
-    position:fixed;
-
-    bottom:20px;
-
-    right:20px;
-
-    background:darkorange;
+.fixed {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: darkorange;
 }
-
-
 
 /*=========================================================
 Extra Space
 =========================================================*/
 
-.space{
-
-    height:1200px;
+.space {
+  height: 1200px;
 }
-
-
-
-/*=========================================================
-                QUICK REVISION
-===========================================================
-
-static
-→ Default position.
-
-relative
-→ Moves from original position.
-
-absolute
-→ Moves relative to nearest positioned parent.
-
-fixed
-→ Fixed relative to browser window.
-
-sticky
-→ Relative until scrolling, then fixed.
-
-=========================================================*/
