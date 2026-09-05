@@ -4,47 +4,34 @@
 
 /*
 Definition:
-z-index controls the stacking order (front and back)
-of overlapping elements.
-
+z-index controls the stacking order (front and back) of overlapping elements.
 Think of it like stacking books.
-
 Higher z-index  -> Comes in Front
 Lower z-index   -> Goes Behind
 
 Example:
-
 z-index: 10;
 z-index: 50;
 z-index: 100;
-
 100 appears above 50 and 10.
 */
-
 
 /*
 IMPORTANT RULE
 
 z-index ONLY works on positioned elements.
-
 The element must have one of these:
-
 position: relative;
 position: absolute;
 position: fixed;
 position: sticky;
 
 It DOES NOT work with:
-
 position: static;   (default)
 
-
 Negative z-index
-
 You can even use negative values.
-
 z-index: -1;
-
 The element goes behind other elements.
 
 Useful for:
@@ -52,14 +39,9 @@ Useful for:
 - Decorative shapes
 */
 
-
 /*
-If two elements have SAME z-index
-
-The element written later in HTML
-comes on top.
+If two elements have SAME z-index, The element written later in HTML comes on top.
 */
-
 
 /*
 Syntax
@@ -85,78 +67,59 @@ body{
 
 .container{
     position:relative;
-
     width:500px;
     height:350px;
-
     margin:60px auto;
-
     border:3px dashed gray;
     background:white;
 }
 
 /*
-All boxes are positioned absolutely
-so they can overlap each other.
+All boxes are positioned absolutely so they can overlap each other.
 */
 
 .box{
     position:absolute;
-
     width:180px;
     height:180px;
-
     color:white;
     font-size:22px;
     font-weight:bold;
-
     display:flex;
     justify-content:center;
     align-items:center;
-
     border:3px solid black;
 }
 
 /*
 Box 1
-
 Lowest layer
 */
 .box1{
     background:#ff6b6b;
-
     top:20px;
     left:20px;
-
     z-index:1;
 }
 
 /*
 Box 2
-
 Above Box 1
 */
 .box2{
     background:#4dabf7;
-
     top:70px;
     left:90px;
-
     z-index:2;
 }
 
 /*
 Box 3
-
-Highest layer
-
-Appears above all boxes.
+Highest layer - Appears above all boxes.
 */
 .box3{
     background:#51cf66;
-
     top:120px;
     left:160px;
-
     z-index:3;
 }
