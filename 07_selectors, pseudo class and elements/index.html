@@ -1,16 +1,15 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>CSS Selectors & Pseudo Classes</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
     <h1>CSS Selectors & Pseudo Classes</h1>
 
-    <hr>
+    <hr />
 
     <!-- ==========================================
          1. UNIVERSAL SELECTOR
@@ -22,7 +21,7 @@
 
     <button>Universal Button</button>
 
-    <hr>
+    <hr />
 
     <!-- ==========================================
          2. ELEMENT SELECTOR
@@ -34,7 +33,7 @@
 
     <h3>Another Heading 3</h3>
 
-    <hr>
+    <hr />
 
     <!-- ==========================================
          3. ID SELECTOR
@@ -46,7 +45,7 @@
 
     <button id="signup">Sign Up</button>
 
-    <hr>
+    <hr />
 
     <!-- ==========================================
          4. CLASS SELECTOR
@@ -58,7 +57,7 @@
 
     <button class="upvote">+ Upvote</button>
 
-    <hr>
+    <hr />
 
     <!-- ==========================================
          5. DESCENDANT SELECTOR
@@ -67,16 +66,16 @@
     <h2>Descendant Selector</h2>
 
     <p class="post">
-        Rahul
-        <a href="#">Follow</a>
+      Rahul
+      <a href="#">Follow</a>
     </p>
 
     <nav>
-        <a href="#">Home</a>
-        <a href="#">About</a>
+      <a href="#">Home</a>
+      <a href="#">About</a>
     </nav>
 
-    <hr>
+    <hr />
 
     <!-- ==========================================
          6. CHILD SELECTOR
@@ -85,16 +84,14 @@
     <h2>Child Selector</h2>
 
     <div class="parent">
+      <input type="text" placeholder="Direct Child" />
 
-        <input type="text" placeholder="Direct Child">
-
-        <section>
-            <input type="text" placeholder="Not a Direct Child">
-        </section>
-
+      <section>
+        <input type="text" placeholder="Not a Direct Child" />
+      </section>
     </div>
 
-    <hr>
+    <hr />
 
     <!-- ==========================================
          7. ADJACENT SIBLING
@@ -102,10 +99,7 @@
 
     <h2>Adjacent Sibling Selector</h2>
 
-    <p>
-        This paragraph is immediately followed
-        by an H3.
-    </p>
+    <p>This paragraph is immediately followed by an H3.</p>
 
     <h3>Adjacent Heading</h3>
 
@@ -113,7 +107,7 @@
 
     <button>Answer</button>
 
-    <hr>
+    <hr />
 
     <!-- ==========================================
          8. ATTRIBUTE SELECTOR
@@ -121,13 +115,13 @@
 
     <h2>Attribute Selector</h2>
 
-    <input type="text" placeholder="Username">
+    <input type="text" placeholder="Username" />
 
-    <br><br>
+    <br /><br />
 
-    <input type="password" placeholder="Password">
+    <input type="password" placeholder="Password" />
 
-    <hr>
+    <hr />
 
     <!-- ==========================================
          PSEUDO CLASSES
@@ -139,17 +133,17 @@
 
     <button>Click Me</button>
 
-    <br><br>
+    <br /><br />
 
-    <input type="radio" id="yes" name="choice">
+    <input type="radio" id="yes" name="choice" />
 
     <label for="yes">Yes</label>
 
-    <input type="radio" id="no" name="choice">
+    <input type="radio" id="no" name="choice" />
 
     <label for="no">No</label>
 
-    <br><br>
+    <br /><br />
 
     <p class="post">First Paragraph</p>
 
@@ -157,7 +151,7 @@
 
     <p class="post">Third Paragraph</p>
 
-    <hr>
+    <hr />
 
     <!-- ==========================================
          PSEUDO ELEMENTS
@@ -166,12 +160,9 @@
     <h2>Pseudo Elements</h2>
 
     <p class="demo">
-        Lorem ipsum dolor sit amet consectetur
-        adipisicing elit. Quaerat necessitatibus
-        aspernatur accusantium, deserunt illum
-        minus eaque, dignissimos harum dolorem
-        amet consequatur.
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat
+      necessitatibus aspernatur accusantium, deserunt illum minus eaque,
+      dignissimos harum dolorem amet consequatur.
     </p>
-
-</body>
+  </body>
 </html>

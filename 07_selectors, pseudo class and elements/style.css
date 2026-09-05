@@ -2,10 +2,7 @@
                     CSS SELECTORS
 =============================================================
 
-Definition:
-A CSS Selector is used to select HTML elements
-that you want to style.
-
+A CSS Selector is used to select HTML elements that you want to style.
 Syntax:
 selector{
     property: value;
@@ -13,32 +10,23 @@ selector{
 
 ========================================================== */
 
-
 /* ==========================================================
 1. UNIVERSAL SELECTOR (*)
 =============================================================
-
-Definition:
-The Universal Selector selects ALL elements
-present on the webpage.
-
+The Universal Selector selects ALL elements present on the webpage.
 Syntax:
 *{
     property:value;
 }
-
 */
 
 *{
     font-family: "Courier New", Courier, monospace;
 }
 
-
 /* ==========================================================
 2. ELEMENT SELECTOR
 =============================================================
-
-Definition:
 Selects all HTML elements of the specified type.
 
 Syntax:
@@ -62,12 +50,9 @@ h3{
     color:purple;
 }
 
-
 /* ==========================================================
 3. ID SELECTOR (#)
 =============================================================
-
-Definition:
 Selects one unique element using its id.
 
 Syntax:
@@ -89,12 +74,9 @@ Example:
     color:white;
 }
 
-
 /* ==========================================================
 4. CLASS SELECTOR (.)
 =============================================================
-
-Definition:
 Selects all elements having the specified class.
 
 Syntax:
@@ -109,14 +91,10 @@ Syntax:
     color:white;
 }
 
-
 /* ==========================================================
 5. DESCENDANT SELECTOR (space)
 =============================================================
-
-Definition:
-Selects all descendants (children, grandchildren,
-etc.) inside a parent element.
+Selects all descendants (children, grandchildren, etc.) inside a parent element.
 
 Syntax:
 parent child{
@@ -134,12 +112,9 @@ nav a{
     color:hotpink;
 }
 
-
 /* ==========================================================
 6. CHILD SELECTOR (>)
 =============================================================
-
-Definition:
 Selects ONLY the direct child of a parent.
 
 Syntax:
@@ -151,12 +126,9 @@ div > input{
     background-color:darksalmon;
 }
 
-
 /* ==========================================================
 7. ADJACENT SIBLING SELECTOR (+)
 =============================================================
-
-Definition:
 Selects the immediate next sibling.
 
 Syntax:
@@ -173,19 +145,14 @@ p + h3{
     color:darkblue;
 }
 
-
 /* ==========================================================
 8. ATTRIBUTE SELECTOR
 =============================================================
-
-Definition:
 Selects elements based on their attributes.
 
 Syntax:
 element[attribute]
-
 element[attribute="value"]
-
 */
 
 input[type="text"]{
@@ -200,14 +167,10 @@ input[type]{
     background-color:ghostwhite;
 }
 
-
 /* ==========================================================
                 CSS PSEUDO CLASSES (:)
 =============================================================
-
-Definition:
-Pseudo-classes define a special state of
-an element.
+Pseudo-classes define a special state of an element.
 
 Syntax:
 selector:pseudo-class
@@ -264,10 +227,7 @@ input[type="radio"]:checked + label{
 /* ==========================================================
                 CSS PSEUDO ELEMENTS (::)
 =============================================================
-
-Definition:
-Pseudo-elements style a specific part
-of an element.
+Pseudo-elements style a specific part of an element.
 
 Syntax:
 selector::pseudo-element
