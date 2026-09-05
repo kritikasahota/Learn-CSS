@@ -1,13 +1,9 @@
 /* ==========================================
    CSS UNITS
-   ==========================================
+=============================================
 
-   Definition:
-   CSS units define the size of elements,
-   fonts, margins, padding, width, height,
-   and spacing.
-
-   Types:
+CSS units define the size of elements, fonts, margins, padding, width, height, and spacing.
+Types:
    1. Absolute Units
    2. Relative Units
 
@@ -29,13 +25,9 @@ h2{
 
 /* ==========================================
    1. ABSOLUTE UNIT (px)
-   ==========================================
-
-   Definition:
-   px (Pixel) is a fixed-size unit.
-
-   It does NOT depend on the parent element
-   or screen size.
+=============================================
+px (Pixel) is a fixed-size unit.
+It does NOT depend on the parent element or screen size.
 
 ========================================== */
 
@@ -53,10 +45,8 @@ h2{
 
 /* ==========================================
    2. PERCENTAGE (%)
-   ==========================================
-
-   Definition:
-   % is relative to the size of the parent.
+=============================================
+% is relative to the size of the parent.
 
 ========================================== */
 
@@ -75,14 +65,9 @@ h2{
 
 /* ==========================================
    3. EM
-   ==========================================
-
-   Definition:
-   em is relative to the font-size of
-   the parent element.
-
-   Formula:
-   Child Size = Parent Font Size × em value
+=============================================
+em is relative to the font-size of the parent element.
+Formula: Child Size = Parent Font Size × em value
 
 ========================================== */
 
@@ -99,15 +84,10 @@ h2{
 
 /* ==========================================
    4. REM
-   ==========================================
-
-   Definition:
-   rem is relative to the root (<html>)
-   font-size.
-
-   Default root font-size = 16px
-
-   Example:
+=============================================
+rem is relative to the root (<html>) font-size.
+Default root font-size = 16px
+Example:
    2rem = 32px
 
 ========================================== */
@@ -120,13 +100,13 @@ h2{
 
 /* ==========================================
    5. VIEWPORT UNITS
-   ==========================================
+=============================================
 
-   vh = Viewport Height
-   vw = Viewport Width
+vh = Viewport Height
+vw = Viewport Width
 
-   100vh = Full browser height
-   100vw = Full browser width
+100vh = Full browser height
+100vw = Full browser width
 
 ========================================== */
 
