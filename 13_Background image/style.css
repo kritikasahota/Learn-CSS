@@ -2,79 +2,47 @@
             CSS BACKGROUND IMAGE
 ===========================================================
 
-Definition:
-The background-image property is used to
-set an image as the background of an element.
+The background-image property is used to set an image as the background of an element.
 
 Syntax:
-
 background-image: url("image.jpg");
 
 Example:
-
 background-image: url("../assets/background.jpg");
 
 =========================================================*/
 
 
 body{
-
     font-family:Arial, Helvetica, sans-serif;
-
     background:#f5f5f5;
-
     text-align:center;
-
     margin:20px;
 }
 
-
 h1{
-
     color:royalblue;
 }
 
-
 .container{
-
     display:flex;
-
     flex-wrap:wrap;
-
     justify-content:center;
-
     gap:25px;
-
     margin-top:30px;
 }
 
-
-/*=========================================================
-                COMMON BOX STYLING
-=========================================================*/
-
 .box{
-
     width:300px;
-
     height:180px;
-
     border:2px solid black;
-
     color:white;
-
     font-size:20px;
-
     font-weight:bold;
-
     display:flex;
-
     justify-content:center;
-
     align-items:center;
-
     background-color:#7aa874;
-
     background-image:url("../assets/background.jpg");
 }
 
@@ -83,15 +51,12 @@ h1{
 1. BACKGROUND SIZE : auto
 ===========================================================
 
-Definition:
-Displays the image in its original size.
-
+Definition: Displays the image in its original size.
 (Default value)
 
 =========================================================*/
 
 .auto{
-
     background-size:auto;
 }
 
@@ -108,14 +73,10 @@ Definition:
 =========================================================*/
 
 .contain{
-
     background-size:contain;
-
     background-repeat:no-repeat;
-
     background-position:center;
 }
-
 
 /*=========================================================
 3. BACKGROUND SIZE : cover
@@ -129,33 +90,21 @@ Definition:
 =========================================================*/
 
 .cover{
-
     background-size:cover;
-
     background-position:center;
 }
-
 
 /*=========================================================
 4. BACKGROUND REPEAT
 ===========================================================
 
-Definition:
-Controls whether the image repeats.
-
-Values:
-
-repeat
-repeat-x
-repeat-y
-no-repeat
+Definition: Controls whether the image repeats.
+Values: repeat, repeat-x, repeat-y, no-repeat
 
 =========================================================*/
 
 .repeat{
-
     background-size:80px;
-
     background-repeat:repeat;
 }
 
@@ -163,61 +112,19 @@ no-repeat
 /*=========================================================
 5. BACKGROUND POSITION
 ===========================================================
+Sets the starting position of the background image.
 
-Definition:
-Sets the starting position of
-the background image.
-
-Common Values:
-
-center
-top
-bottom
-left
-right
+Common Values: center, top, bottom, left, right
 
 Examples:
-
 background-position:center;
-
 background-position:top right;
 
 =========================================================*/
 
 .position{
-
     background-size:120px;
-
     background-repeat:no-repeat;
-
     background-position:bottom right;
 }
 
-
-
-/*=========================================================
-                QUICK REVISION
-===========================================================
-
-background-image
-→ Adds an image.
-
-background-size
-→ Controls image size.
-
-auto
-→ Original size.
-
-contain
-→ Entire image visible.
-
-cover
-→ Entire element covered.
-
-background-repeat
-→ Controls repeating.
-
-background-position
-→ Controls image location.
-
-=========================================================*/
